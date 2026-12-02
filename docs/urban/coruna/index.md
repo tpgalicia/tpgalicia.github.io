@@ -6,7 +6,6 @@ El transporte urbano de A Coruña consiste en un servicio de autobuses urbanos p
 
 Los datos de las líneas de autobuses urbanos de A Coruña se pueden obtener en formato GTFS desde el [NAP](../other/nap.md) del Ministerio de Transportes y Movilidad Sostenible. La URL del dataset es <https://nap.transportes.gob.es/Files/Detail/1376>.
 
-Además, el Concello dispone de un servidor FTP con el historial de feeds GTFS para el ayuntamiento, al que se puede acceder a través de `ftp://tranviasro:TR4nV14S.ro@ftp.coruna.es/`.
 
 El feed GTFS solo incluye los archivos obligatorios `agency.txt`, `routes.txt`, `trips.txt`, `stops.txt`, `stop_times.txt`, `calendar.txt` y `calendar_dates.txt` y, también, `shapes.txt`.
 
@@ -19,13 +18,13 @@ Esta página documenta la API que utiliza la página [iTranvías](https://itranv
 
 ### Contenidos
 
-- [Información general]: Datos generales sobre el sistema de transporte
-    - [Líneas]: Líneas y sus recorridos
-    - [Paradas]: Paradas y las rutas que pasan por las mismas
-    - [Enlaces]: Enlaces permitidos y su coste
-    - [Precios]: Tarifas disponibles
-- [Paradas]: Próximos buses para una parada
-- [Líneas]: Información sobre una línea
+- Información general: Datos generales sobre el sistema de transporte
+    - Líneas: Líneas y sus recorridos
+    - Paradas: Paradas y las rutas que pasan por las mismas
+    - Enlaces: Enlaces permitidos y su coste
+    - Precios: Tarifas disponibles
+- Paradas: Próximos buses para una parada
+- Líneas: Información sobre una línea
     - Posición de los buses sobre el recorrido
     - Posición geográfica de los buses
     - Horas de salida
