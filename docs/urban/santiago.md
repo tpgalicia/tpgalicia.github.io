@@ -1,6 +1,6 @@
 # Urbano de Santiago de Compostela
 
-El transporte urbano de Santiago de Compostela consiste en un servicio de autobuses urbanos gestionados por [Tussa](https://tussa.org) y prestados principalmente por [Tralusa](https://www.monbus.es/es/movilidad/urbanos-y-metropolitanos/transporte-urbano-de-santiago) (Grupo Monbus) y también [Mosquera](https://www.autocaresriasbaixas.com/descargas.aspx?grupo=23) (Grupo Rías Baixas), [Grabanxa](https://autosgrabanxa.es/), [Aucasa](https://arriva.es/es/galicia) (Grupo Arriva) y [Hermanos Ferrín](http://www.grupoferrin.com/); en régimen de concesión por parte del Concello de Santiago de Compostela y en precario desde 2016.
+El transporte urbano de Santiago de Compostela consiste en un servicio de autobuses urbanos gestionados por [Stela](https://stela.gal) y prestados por el grupo [Monbus](https://www.monbus.es/es/movilidad/urbanos-y-metropolitanos/transporte-urbano-de-santiago).
 
 ## Datos estáticos
 
@@ -20,7 +20,7 @@ La única forma de acceder a estos datos (de manera individualizada) es aprovech
 Llamando por HTTP POST a siguiente URL se obtienen todas las paradas con su código, nombre, zona (barrio, no tarifaria), coordenadas y líneas . Poniendo el parámetro `nombre` vacío se obtienen todas las paradas, aunque se puede hacer una búsqueda por nombre o id {"ids":["691"]}. 
 
 ```http
-POST https:/tralusa.org/stops
+POST https:/streleira.org/stops
 
 
 [
@@ -45,7 +45,7 @@ POST https:/tralusa.org/stops
 También es posible buscar las paradas al rededor de un punto llamando por HTTP POST a siguiente URL, poniendo al final las coordenadas.
 
 ```http
-POST https://maisbus.santiago.com/stops/42.9301279/-8.5193463
+POST https://bus.goretti.com/stops/42.9301279/-8.5193463
 
 
 [
